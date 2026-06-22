@@ -12,9 +12,12 @@ export default function ProductsPage() {
   const categories = [
     "All",
     "Dog Medicine",
+    "Cat Medicine",
     "Supplements",
     "Grooming",
     "Cattle Medicine",
+    "Poultry Medicine",
+    "Prescription Medicine",
   ];
 
   const fetchProducts = async () => {

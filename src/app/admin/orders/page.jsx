@@ -56,7 +56,7 @@ export default function AdminOrdersPage() {
         </p>
 
         <div className="mt-8 overflow-x-auto rounded-3xl bg-slate-900">
-          <table className="w-full min-w-[850px] text-left text-sm">
+          <table className="w-full min-w-212.5 text-left text-sm">
             <thead className="bg-slate-800 text-slate-300">
               <tr>
                 <th className="p-4">Order No</th>

@@ -89,7 +89,7 @@ export default function UploadProductsPage() {
           <h2 className="text-xl font-black">Required Sheet Columns</h2>
 
           <div className="mt-4 overflow-x-auto">
-            <table className="w-full min-w-[620px] text-left text-sm">
+            <table className="w-full min-w-155 text-left text-sm">
               <thead className="text-slate-300">
                 <tr>
                   <th className="p-3">Column</th>

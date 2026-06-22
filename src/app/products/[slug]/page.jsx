@@ -74,7 +74,7 @@ export default function ProductDetailPage() {
             <img
               src={product.image?.url}
               alt={product.name}
-              className="h-[320px] w-full rounded-3xl object-cover md:h-[480px]"
+              className="h-80 w-full rounded-3xl object-cover md:h-120"
             />
           </div>
 

@@ -26,9 +26,9 @@ export default function HomePage() {
   return (
     <main className="min-h-screen bg-[#F8FAFC]">
       {/* Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-emerald-800 via-emerald-700 to-teal-600 px-6 py-20 text-white">
-        <div className="absolute right-[-120px] top-[-120px] h-80 w-80 rounded-full bg-white/10 blur-3xl" />
-        <div className="absolute bottom-[-120px] left-[-120px] h-80 w-80 rounded-full bg-white/10 blur-3xl" />
+      <section className="relative overflow-hidden bg-linear-to-br from-emerald-800 via-emerald-700 to-teal-600 px-6 py-20 text-white">
+        <div className="absolute -right-30 -top-30 h-80 w-80 rounded-full bg-white/10 blur-3xl" />
+        <div className="absolute -bottom-30 -left-30 h-80 w-80 rounded-full bg-white/10 blur-3xl" />
 
         <div className="relative mx-auto grid max-w-6xl gap-10 md:grid-cols-2 md:items-center">
           <div>
@@ -79,11 +79,11 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="rounded-[2rem] bg-white/10 p-4 backdrop-blur">
+          <div className="rounded-4xl bg-white/10 p-4 backdrop-blur">
             <img
               src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=900"
               alt="Veterinary products"
-              className="h-[420px] w-full rounded-[1.5rem] object-cover"
+              className="h-105 w-full rounded-3xl object-cover"
             />
           </div>
         </div>
@@ -196,7 +196,7 @@ export default function HomePage() {
 
       {/* Admin Demo CTA */}
       <section className="mx-auto max-w-6xl px-6 py-12">
-        <div className="rounded-[2rem] bg-slate-950 p-8 text-white md:p-10">
+        <div className="rounded-4xl bg-slate-950 p-8 text-white md:p-10">
           <div className="grid gap-8 md:grid-cols-[1fr_340px] md:items-center">
             <div>
               <p className="text-sm font-black uppercase tracking-[0.25em] text-emerald-400">
